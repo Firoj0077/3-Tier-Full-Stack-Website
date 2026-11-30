@@ -24,10 +24,7 @@ DB_URL=[Your MongoDB Atlas Connection URL]
 SECRET=[Your Chosen Secret Key] # This can be any value you prefer
 ```
 
-After configuring the .env file, you can start the project by running:
-```sh
-docker compose up
-```
+
 
 ## Application Screenshots
 ![](./images/home.jpg)
