@@ -26,7 +26,3 @@ SECRET=[Your Chosen Secret Key] # This can be any value you prefer
 
 
 
-## Application Screenshots
-![](./images/home.jpg)
-![](./images/campgrounds.jpg)
-![](./images/register.jpg)
